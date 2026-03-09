@@ -1,0 +1,18 @@
+AI Chat Documentation
+
+Project title: Used Ford Car Price Prediction Project
+
+Tool used:
+- ChatGPT
+
+Summary of how AI was used:
+1. Brainstormed a project idea aligned with the class rubric.
+2. Helped structure the notebook sections.
+3. Suggested data cleaning steps.
+4. Helped design EDA questions and visualizations.
+5. Helped compare Linear Regression, Polynomial Regression, and Ridge Regression.
+6. Helped set up GridSearchCV for Ridge Regression.
+7. Helped draft the README and project documentation.
+
+Suggested submission note:
+This file documents the AI support used during the development of the project, as required by the assignment.
